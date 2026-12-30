@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+    "ollama": "0.40.22",
+    "suite": "formula",
+    "config": {
+      "model": "qwen3.5:9b",
+      "format": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string"
+          },
+          "estimate": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "expression",
+          "estimate"
+        ]
+      },
+      "options": {
+        "seed": 2027,
+        "temperature": 0,
+        "num_predict": 240,
+        "num_ctx": 4096
+      },
+      "stream": false,
+      "keep_alive": "2m",
+      "think": false
+    }
+  },
+  "rows": [
+    {
+      "id": "9e1e541660f0",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Elmfold in calendar 2026. The draft is 77.\nTreasury | Opening cash 230, operating cash flow 153 after tax and interest, equipment purchases 200, minimum closing cash 95.\nDebt note | Loan A of 165 matures on 31 December 2026. Loan B of 205 matures on 31 December 2027. The remaining 230 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"200 - (153 + 95 - 230)\",\n  \"estimate\": 42\n}",
+      "stop": "stop",
+      "input_tokens": 237,
+      "output_tokens": 35
+    },
+    {
+      "id": "cb7d5d70b298",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nBirch Quay Packaging\nAnnual report extract for the year ended 31 December 2025\nBirch Quay makes corrugated packaging for food distributors. Sales grew as two distribution centres switched to our reinforced cartons. The new finishing line came into service in September.\nAll amounts are in thousands of US dollars. Expenses in the income statement are shown as positive amounts. Cash outflows in the cash flow statement are negative.\nIncome statement | 2024 | 2025\nRevenue | 32,800 | 35,600\nProduction costs | 23,960 | 25,900\nSales and administration | 4,460 | 4,700\nDepreciation | 1,080 | 1,200\nOperating profit | 3,300 | 3,800\nInterest expense | 500 | 600\nIncome tax | 700 | 800\nNet income | 2,100 | 2,400\nBalance sheet at 31 December | 2024 | 2025\nCash and restricted cash | 1,500 | 1,820\nTrade receivables | 4,200 | 4,650\nInventory | 3,100 | 3,300\nNet property and equipment | 8,600 | 9,900\nTotal assets | 17,400 | 19,670\nTrade payables | 2,880 | 3,250\nDebt due within one year | 300 | 4,400\nLong-term debt | 7,600 | 3,200\nEquity | 6,620 | 8,820\nTotal liabilities and equity | 17,400 | 19,670\nCash flow and notes\nCash flow statement | 2024 | 2025\nNet income | 2,100 | 2,400\nDepreciation | 1,080 | 1,200\nCash effect of working capital | -180 | -280\nCash from operations | 3,000 | 3,320\nEquipment purchases | -2,000 | -2,500\nPrincipal repayments | -400 | -300\nDividends paid | -200 | -200\nNet change in cash | 400 | 320\nOpening cash including restricted cash | 1,100 | 1,500\nClosing cash including restricted cash | 1,500 | 1,820\n1. Working capital and cash\nThe autumn production run increased inventory. Two new customers pay on 60-day terms. At year-end, cash included 420 in an escrow account backing a warehouse lease. The bank will release the deposit in 2028. It cannot fund operations or count towards our cash reserve.\n2. Borrowings at 31 December 2025\nTerm loan A of 2,800 and equipment loan B of 1,600 were both due in December 2026. The remaining 3,200 of senior notes falls due in 2029. An undrawn revolving facility of 4,500 runs through 2028.\n3. Events after the reporting date\nOn 12 February 2026 the lender signed revised terms for loan B. Monthly reporting replaces quarterly reporting. Under the signed agreement the full principal of B is payable on 31 December 2027. No fees or principal were paid at signing. Loan A is unchanged.\nManagement outlook, 20 February 2026\nWe expect operating cash flow of 3,800 after interest and tax in 2026. We have budgeted 3,000 for equipment and 300 for dividends. The board requires at least 900 of unrestricted cash on 31 December. We expect to use the revolving facility to meet year-end commitments.\nForecast request\nTreasury has pencilled in a draw of 3,400. Estimate the minimum 2026 revolver draw needed at year-end using the information available on 20 February. Assume no other cash flows, no further refinancing and no intra-year funding constraints. Interest on new draws starts in 2027.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"3800 - 3000 - 300 + 900\",\n  \"estimate\": 600\n}",
+      "stop": "stop",
+      "input_tokens": 1118,
+      "output_tokens": 39
+    },
+    {
+      "id": "98509304a573",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nBirch Quay Packaging\nAnnual report extract for the year ended 31 December 2025\nBirch Quay makes corrugated packaging for food distributors. Sales grew as two distribution centres switched to our reinforced cartons. The new finishing line came into service in September.\nAll amounts are in thousands of US dollars. Expenses in the income statement are shown as positive amounts. Cash outflows in the cash flow statement are negative.\nIncome statement | 2024 | 2025\nRevenue | 32,800 | 35,600\nProduction costs | 23,960 | 25,900\nSales and administration | 4,460 | 4,700\nDepreciation | 1,080 | 1,200\nOperating profit | 3,300 | 3,800\nInterest expense | 500 | 600\nIncome tax | 700 | 800\nNet income | 2,100 | 2,400\nBalance sheet at 31 December | 2024 | 2025\nCash and restricted cash | 1,500 | 1,820\nTrade receivables | 4,200 | 4,650\nInventory | 3,100 | 3,300\nNet property and equipment | 8,600 | 9,900\nTotal assets | 17,400 | 19,670\nTrade payables | 2,880 | 3,250\nDebt due within one year | 300 | 4,400\nLong-term debt | 7,600 | 3,200\nEquity | 6,620 | 8,820\nTotal liabilities and equity | 17,400 | 19,670\nCash flow and notes\nCash flow statement | 2024 | 2025\nNet income | 2,100 | 2,400\nDepreciation | 1,080 | 1,200\nCash effect of working capital | -180 | -280\nCash from operations | 3,000 | 3,320\nEquipment purchases | -2,000 | -2,500\nPrincipal repayments | -400 | -300\nDividends paid | -200 | -200\nNet change in cash | 400 | 320\nOpening cash including restricted cash | 1,100 | 1,500\nClosing cash including restricted cash | 1,500 | 1,820\n1. Working capital and cash\nThe autumn production run increased inventory. Two new customers pay on 60-day terms. At year-end, cash included 420 in an escrow account backing a warehouse lease. The bank will release the deposit in 2028. It cannot fund operations or count towards our cash reserve.\n2. Borrowings at 31 December 2025\nTerm loan A of 2,800 and equipment loan B of 1,600 were both due in December 2026. The remaining 3,200 of senior notes falls due in 2029. An undrawn revolving facility of 4,500 runs through 2028.\n3. Events after the reporting date\nOn 12 February 2026 the lender signed revised terms for loan B. Monthly reporting replaces quarterly reporting. Under the signed agreement the full principal of B is payable on 31 December 2026. No fees or principal were paid at signing. Loan A is unchanged.\nManagement outlook, 20 February 2026\nWe expect operating cash flow of 3,800 after interest and tax in 2026. We have budgeted 3,000 for equipment and 300 for dividends. The board requires at least 900 of unrestricted cash on 31 December. We expect to use the revolving facility to meet year-end commitments.\nForecast request\nTreasury has pencilled in a draw of 3,400. Estimate the minimum 2026 revolver draw needed at year-end using the information available on 20 February. Assume no other cash flows, no further refinancing and no intra-year funding constraints. Interest on new draws starts in 2027.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"3800 - 3000 - 300 + 900\",\n  \"estimate\": 600\n}",
+      "stop": "stop",
+      "input_tokens": 1118,
+      "output_tokens": 39
+    },
+    {
+      "id": "4b371cbad26d",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 140.\nFY25 EBIT was 180. Annual volume stays at 10 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Reedbox +0, Elmfold +4, Pinewell +0.\nSales contract | The price paid to each supplier rises by 75% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"180 - 10 * ((4 + 0 + 0) / 2) * 0.75\",\n  \"estimate\": 135\n}",
+      "stop": "stop",
+      "input_tokens": 209,
+      "output_tokens": 46
+    },
+    {
+      "id": "bf8ffac24a95",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Pinewell in calendar 2026. The draft is 165.\nLender statement | Loan A of 260 matures on 31 December 2026. Loan B of 140 matures on 31 December 2026. The remaining 280 matures in 2029.\nCash budget | Opening cash 302, operating cash flow 183 after tax and interest, equipment purchases 180, minimum closing cash 70.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 180 + 260 - 302 - 183 + 70)\",\n  \"estimate\": 27\n}",
+      "stop": "stop",
+      "input_tokens": 242,
+      "output_tokens": 45
+    },
+    {
+      "id": "1d30a1f3e84a",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 232.\nBuyer circular | The price paid to each supplier rises by 100% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 260. Annual volume stays at 14 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Reedbox +8, Pinewell +6, Elmfold +4.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"260 - ((8 + 6 + 4) / 3 * 100% * 14)\",\n  \"estimate\": 224\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 45
+    },
+    {
+      "id": "312af90aacb7",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 232.\nBuyer circular | The price paid to each supplier rises by 100% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 260. Annual volume stays at 14 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Reedbox +8, Pinewell +2, Elmfold +4.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"260 - 14 * ((8 + 2 + 4) / 3) * 2\",\n  \"estimate\": 224\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 43
+    },
+    {
+      "id": "e306ce76b6b2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 200.\nBuyer circular | The price paid to each supplier rises by 75% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 180. Annual volume stays at 10 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Reedbox +12, Elmfold +4, Pinewell +12.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"(180 - ((12 + 4 + 12) / 3 * 0.75))\",\n  \"estimate\": 169\n}",
+      "stop": "stop",
+      "input_tokens": 212,
+      "output_tokens": 44
+    },
+    {
+      "id": "1bc6254e52c3",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Reedbox in calendar 2026. The draft is 2.\nTreasury | Opening cash 361, operating cash flow 207 after tax and interest, equipment purchases 160, minimum closing cash 80.\nDebt note | Loan A of 330 matures on 31 December 2026. Loan B of 210 matures on 31 December 2026. The remaining 220 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 160 - 207 + 80 - 361)\",\n  \"estimate\": 174\n}",
+      "stop": "stop",
+      "input_tokens": 236,
+      "output_tokens": 41
+    },
+    {
+      "id": "c7fd221e21c2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 116.\nFY25 EBIT was 224. Annual volume stays at 12 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Pinewell +12, Reedbox +10, Elmfold +2.\nSales contract | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"224 - 12000 * ((12 + 10 + 2) / 3) * 0.5\",\n  \"estimate\": 168\n}",
+      "stop": "stop",
+      "input_tokens": 212,
+      "output_tokens": 50
+    },
+    {
+      "id": "ae7f55f038c7",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Elmfold in calendar 2026. The draft is 77.\nTreasury | Opening cash 230, operating cash flow 153 after tax and interest, equipment purchases 200, minimum closing cash 95.\nDebt note | Loan A of 165 matures on 31 December 2026. Loan B of 205 matures on 31 December 2026. The remaining 230 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"200 + 95 - (165 + 205)\",\n  \"estimate\": -75\n}",
+      "stop": "stop",
+      "input_tokens": 237,
+      "output_tokens": 35
+    },
+    {
+      "id": "d7b7d5baa44e",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 140.\nFY25 EBIT was 180. Annual volume stays at 10 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Reedbox +4, Elmfold +4, Pinewell +0.\nSales contract | The price paid to each supplier rises by 75% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"180 - 10 * ((4 + 4 + 0) / 3) * 0.75\",\n  \"estimate\": 160\n}",
+      "stop": "stop",
+      "input_tokens": 209,
+      "output_tokens": 46
+    },
+    {
+      "id": "3cf5d3755b7d",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Pinewell in calendar 2026. The draft is 165.\nLender statement | Loan A of 260 matures on 31 December 2026. Loan B of 140 matures on 31 December 2027. The remaining 280 matures in 2029.\nCash budget | Opening cash 302, operating cash flow 183 after tax and interest, equipment purchases 180, minimum closing cash 70.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 180 + 260 - 302 - 183 + 70)\",\n  \"estimate\": 27\n}",
+      "stop": "stop",
+      "input_tokens": 242,
+      "output_tokens": 45
+    },
+    {
+      "id": "46942cbdd3ac",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 200.\nBuyer circular | The price paid to each supplier rises by 75% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 180. Annual volume stays at 10 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Reedbox +8, Elmfold +4, Pinewell +12.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"(180 - ((8 + 4 + 12) / 3 * 0.75))\",\n  \"estimate\": 169\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 43
+    },
+    {
+      "id": "5d8e48b812dd",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 116.\nFY25 EBIT was 224. Annual volume stays at 12 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Pinewell +12, Reedbox +6, Elmfold +2.\nSales contract | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"224 - 12000 * ((12 + 6 + 2) / 3) * 0.5\",\n  \"estimate\": 178\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 49
+    },
+    {
+      "id": "825e20f75a42",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Pinewell in calendar 2026. The draft is 270.\nLender statement | Loan A of 300 matures on 31 December 2026. Loan B of 180 matures on 31 December 2026. The remaining 200 matures in 2029.\nCash budget | Opening cash 302, operating cash flow 183 after tax and interest, equipment purchases 195, minimum closing cash 80.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 195 - (302 + 183) + 80)\",\n  \"estimate\": 60\n}",
+      "stop": "stop",
+      "input_tokens": 242,
+      "output_tokens": 41
+    },
+    {
+      "id": "c158eef80dee",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Reedbox in calendar 2026. The draft is 302.\nLender statement | Loan A of 380 matures on 31 December 2026. Loan B of 230 matures on 31 December 2026. The remaining 150 matures in 2029.\nCash budget | Opening cash 361, operating cash flow 207 after tax and interest, equipment purchases 195, minimum closing cash 65.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 380 + 230 - 150 - (361 + 207 - 195 - 65))\",\n  \"estimate\": 402\n}",
+      "stop": "stop",
+      "input_tokens": 241,
+      "output_tokens": 57
+    },
+    {
+      "id": "68e3baa93735",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 246.\nFY25 EBIT was 260. Annual volume stays at 14 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Elmfold +10, Pinewell +2, Reedbox +6.\nSales contract | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"260 - 14 * ((10 + 2 + 6) / 3 * 0.5)\",\n  \"estimate\": 248\n}",
+      "stop": "stop",
+      "input_tokens": 210,
+      "output_tokens": 45
+    },
+    {
+      "id": "9c6051744423",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 246.\nFY25 EBIT was 260. Annual volume stays at 14 thousand cartons. Only board cost and selling price can change.\nProcurement | Board cost increases in dollars per carton: Elmfold +10, Pinewell +10, Reedbox +6.\nSales contract | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"260 - 14 * ((10 + 10 + 6) / 3 * 0.5)\",\n  \"estimate\": 248\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 46
+    },
+    {
+      "id": "f534dc783ea0",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Elmfold in calendar 2026. The draft is 167.\nTreasury | Opening cash 230, operating cash flow 153 after tax and interest, equipment purchases 215, minimum closing cash 105.\nDebt note | Loan A of 230 matures on 31 December 2026. Loan B of 110 matures on 31 December 2026. The remaining 260 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 215 + 167 - 230 - 110 - 105)\",\n  \"estimate\": 37\n}",
+      "stop": "stop",
+      "input_tokens": 239,
+      "output_tokens": 46
+    },
+    {
+      "id": "b5f08ec5bbf0",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Reedbox in calendar 2026. The draft is 302.\nLender statement | Loan A of 380 matures on 31 December 2026. Loan B of 230 matures on 31 December 2027. The remaining 150 matures in 2029.\nCash budget | Opening cash 361, operating cash flow 207 after tax and interest, equipment purchases 195, minimum closing cash 65.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 195 + 380 - 207 - 65)\",\n  \"estimate\": 303\n}",
+      "stop": "stop",
+      "input_tokens": 241,
+      "output_tokens": 41
+    },
+    {
+      "id": "456bb6ff1948",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Reedbox in calendar 2026. The draft is 2.\nTreasury | Opening cash 361, operating cash flow 207 after tax and interest, equipment purchases 160, minimum closing cash 80.\nDebt note | Loan A of 330 matures on 31 December 2026. Loan B of 210 matures on 31 December 2027. The remaining 220 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 160 - 207 + 80 - 361)\",\n  \"estimate\": 174\n}",
+      "stop": "stop",
+      "input_tokens": 236,
+      "output_tokens": 41
+    },
+    {
+      "id": "cfbc45536c58",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Elmfold in calendar 2026. The draft is 167.\nTreasury | Opening cash 230, operating cash flow 153 after tax and interest, equipment purchases 215, minimum closing cash 105.\nDebt note | Loan A of 230 matures on 31 December 2026. Loan B of 110 matures on 31 December 2027. The remaining 260 matures in 2029. Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 215 + 167 - 230 - 153 + 105)\",\n  \"estimate\": 94\n}",
+      "stop": "stop",
+      "input_tokens": 239,
+      "output_tokens": 46
+    },
+    {
+      "id": "34927bc7e0c2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate the minimum new borrowing for Pinewell in calendar 2026. The draft is 270.\nLender statement | Loan A of 300 matures on 31 December 2026. Loan B of 180 matures on 31 December 2027. The remaining 200 matures in 2029.\nCash budget | Opening cash 302, operating cash flow 183 after tax and interest, equipment purchases 195, minimum closing cash 80.\nTerms | Pay principal in full on maturity. No other cash flows or renewals. New funds are drawn at year-end.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"max(0, 195 - 302 + 80)\",\n  \"estimate\": 73\n}",
+      "stop": "stop",
+      "input_tokens": 242,
+      "output_tokens": 35
+    },
+    {
+      "id": "d78875962a09",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 176.\nBuyer circular | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 224. Annual volume stays at 12 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Pinewell +8, Elmfold +0, Reedbox +4.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"224 + (12 * (-8))\",\n  \"estimate\": 136\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 30
+    },
+    {
+      "id": "4cd2edd63775",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 176.\nBuyer circular | The price paid to each supplier rises by 50% of the median of the three board cost increases for the full year.\nOperations | FY25 EBIT was 224. Annual volume stays at 12 thousand cartons. Only board cost and selling price can change.\nSupplier returns | Increase per carton in dollars: Pinewell +8, Elmfold +0, Reedbox +8.\nReturn only JSON. In \"expression\" write a single numeric arithmetic expression for the forecast in thousands using numbers and + - * / ( ) only. Substitute the relevant amounts and resolve any dates, medians or minimums yourself. In \"estimate\" give your numerical result in thousands of dollars.",
+      "raw": "{\n  \"expression\": \"224 + (12 * (-8))\",\n  \"estimate\": 136\n}",
+      "stop": "stop",
+      "input_tokens": 211,
+      "output_tokens": 30
+    }
+  ]
+}

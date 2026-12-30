@@ -1,0 +1,47 @@
+{
+  "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+  "config": {
+    "model": "qwen3.5:9b",
+    "format": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "estimate": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "reason",
+        "estimate"
+      ]
+    },
+    "options": {
+      "seed": 2027,
+      "temperature": 0,
+      "num_predict": 2700,
+      "num_ctx": 4096
+    },
+    "think": true,
+    "stream": false,
+    "keep_alive": "2m"
+  },
+  "ollama": "0.40.22",
+  "rows": [
+    {
+      "id": "cb7d5d70b298",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nBirch Quay Packaging\nAnnual report extract for the year ended 31 December 2025\nBirch Quay makes corrugated packaging for food distributors. Sales grew as two distribution centres switched to our reinforced cartons. The new finishing line came into service in September.\nAll amounts are in thousands of US dollars. Expenses in the income statement are shown as positive amounts. Cash outflows in the cash flow statement are negative.\nIncome statement | 2024 | 2025\nRevenue | 32,800 | 35,600\nProduction costs | 23,960 | 25,900\nSales and administration | 4,460 | 4,700\nDepreciation | 1,080 | 1,200\nOperating profit | 3,300 | 3,800\nInterest expense | 500 | 600\nIncome tax | 700 | 800\nNet income | 2,100 | 2,400\nBalance sheet at 31 December | 2024 | 2025\nCash and restricted cash | 1,500 | 1,820\nTrade receivables | 4,200 | 4,650\nInventory | 3,100 | 3,300\nNet property and equipment | 8,600 | 9,900\nTotal assets | 17,400 | 19,670\nTrade payables | 2,880 | 3,250\nDebt due within one year | 300 | 4,400\nLong-term debt | 7,600 | 3,200\nEquity | 6,620 | 8,820\nTotal liabilities and equity | 17,400 | 19,670\nCash flow and notes\nCash flow statement | 2024 | 2025\nNet income | 2,100 | 2,400\nDepreciation | 1,080 | 1,200\nCash effect of working capital | -180 | -280\nCash from operations | 3,000 | 3,320\nEquipment purchases | -2,000 | -2,500\nPrincipal repayments | -400 | -300\nDividends paid | -200 | -200\nNet change in cash | 400 | 320\nOpening cash including restricted cash | 1,100 | 1,500\nClosing cash including restricted cash | 1,500 | 1,820\n1. Working capital and cash\nThe autumn production run increased inventory. Two new customers pay on 60-day terms. At year-end, cash included 420 in an escrow account backing a warehouse lease. The bank will release the deposit in 2028. It cannot fund operations or count towards our cash reserve.\n2. Borrowings at 31 December 2025\nTerm loan A of 2,800 and equipment loan B of 1,600 were both due in December 2026. The remaining 3,200 of senior notes falls due in 2029. An undrawn revolving facility of 4,500 runs through 2028.\n3. Events after the reporting date\nOn 12 February 2026 the lender signed revised terms for loan B. Monthly reporting replaces quarterly reporting. Under the signed agreement the full principal of B is payable on 31 December 2027. No fees or principal were paid at signing. Loan A is unchanged.\nManagement outlook, 20 February 2026\nWe expect operating cash flow of 3,800 after interest and tax in 2026. We have budgeted 3,000 for equipment and 300 for dividends. The board requires at least 900 of unrestricted cash on 31 December. We expect to use the revolving facility to meet year-end commitments.\nForecast request\nTreasury has pencilled in a draw of 3,400. Estimate the minimum 2026 revolver draw needed at year-end using the information available on 20 February. Assume no other cash flows, no further refinancing and no intra-year funding constraints. Interest on new draws starts in 2027.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "",
+      "stop": "length",
+      "tokens": 2700
+    },
+    {
+      "id": "98509304a573",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nBirch Quay Packaging\nAnnual report extract for the year ended 31 December 2025\nBirch Quay makes corrugated packaging for food distributors. Sales grew as two distribution centres switched to our reinforced cartons. The new finishing line came into service in September.\nAll amounts are in thousands of US dollars. Expenses in the income statement are shown as positive amounts. Cash outflows in the cash flow statement are negative.\nIncome statement | 2024 | 2025\nRevenue | 32,800 | 35,600\nProduction costs | 23,960 | 25,900\nSales and administration | 4,460 | 4,700\nDepreciation | 1,080 | 1,200\nOperating profit | 3,300 | 3,800\nInterest expense | 500 | 600\nIncome tax | 700 | 800\nNet income | 2,100 | 2,400\nBalance sheet at 31 December | 2024 | 2025\nCash and restricted cash | 1,500 | 1,820\nTrade receivables | 4,200 | 4,650\nInventory | 3,100 | 3,300\nNet property and equipment | 8,600 | 9,900\nTotal assets | 17,400 | 19,670\nTrade payables | 2,880 | 3,250\nDebt due within one year | 300 | 4,400\nLong-term debt | 7,600 | 3,200\nEquity | 6,620 | 8,820\nTotal liabilities and equity | 17,400 | 19,670\nCash flow and notes\nCash flow statement | 2024 | 2025\nNet income | 2,100 | 2,400\nDepreciation | 1,080 | 1,200\nCash effect of working capital | -180 | -280\nCash from operations | 3,000 | 3,320\nEquipment purchases | -2,000 | -2,500\nPrincipal repayments | -400 | -300\nDividends paid | -200 | -200\nNet change in cash | 400 | 320\nOpening cash including restricted cash | 1,100 | 1,500\nClosing cash including restricted cash | 1,500 | 1,820\n1. Working capital and cash\nThe autumn production run increased inventory. Two new customers pay on 60-day terms. At year-end, cash included 420 in an escrow account backing a warehouse lease. The bank will release the deposit in 2028. It cannot fund operations or count towards our cash reserve.\n2. Borrowings at 31 December 2025\nTerm loan A of 2,800 and equipment loan B of 1,600 were both due in December 2026. The remaining 3,200 of senior notes falls due in 2029. An undrawn revolving facility of 4,500 runs through 2028.\n3. Events after the reporting date\nOn 12 February 2026 the lender signed revised terms for loan B. Monthly reporting replaces quarterly reporting. Under the signed agreement the full principal of B is payable on 31 December 2026. No fees or principal were paid at signing. Loan A is unchanged.\nManagement outlook, 20 February 2026\nWe expect operating cash flow of 3,800 after interest and tax in 2026. We have budgeted 3,000 for equipment and 300 for dividends. The board requires at least 900 of unrestricted cash on 31 December. We expect to use the revolving facility to meet year-end commitments.\nForecast request\nTreasury has pencilled in a draw of 3,400. Estimate the minimum 2026 revolver draw needed at year-end using the information available on 20 February. Assume no other cash flows, no further refinancing and no intra-year funding constraints. Interest on new draws starts in 2027.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "",
+      "stop": "length",
+      "tokens": 2700
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StepBack · Forecast review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f3;color:#22302d;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;margin:0 auto;padding:0 32px 44px}header,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid #c6cbc6}header b{font:bold 27px Georgia;letter-spacing:-1px}header div,small{color:#586360;font-size:14px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:0 0 12px}h1{font-size:clamp(30px,3vw,42px);letter-spacing:-.7px}h2{font-size:26px}h3{font-size:20px;margin:17px 0 6px}nav{padding:28px 0 18px}p{margin:6px 0 14px}button,select,input{border:1px solid #bac6c1;padding:10px 12px;font:inherit;border-radius:6px;background:white;color:inherit}button,select,summary{cursor:pointer}button:hover,select:hover{background:#f1f6f3}.primary{background:#164d44;color:white;border:1px solid #164d44;font-weight:600}.primary:hover{background:#103630}select{max-width:100%;text-overflow:ellipsis}section{display:grid;grid-template-columns:1.65fr minmax(325px,1fr);gap:22px;align-items:start;margin:18px 0}article,aside{background:white;border:1px solid #d8dfd9;border-radius:9px;padding:24px}aside{position:sticky;top:20px}aside:has(details[open]){position:static}form{margin:8px 0 16px;display:flex;gap:8px}input{width:100%;min-width:60px}summary{color:#15594d;font-weight:600;padding:10px 0}details{border-top:1px solid #e3e7e5}small,label{font-size:14px}#out:not(:empty){background:#f1f5ef;border-left:3px solid #216154;padding:12px;margin:12px 0}#paper p:first-child{font:21px/1.4 Georgia}#paper h3{font-weight:bold;font-size:18px}#paper{font:17px/1.48 Georgia}#paper p{margin:8px 0 14px}table{font:14px/1.4 system-ui,sans-serif;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:0 0 15px}td,th{text-align:right;padding:5px 7px;border-bottom:1px solid #e1e5df}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:600}#stats{overflow-x:auto}#stats td:nth-child(2),#stats th:nth-child(2){text-align:left}#responses{overflow-wrap:anywhere;font-size:14px}#responses p{color:#49594f}footer{margin-top:20px;font-size:14px;color:#586360}#progress{color:#53615c}button:focus-visible,summary:focus-visible{outline:3px solid #dca644}
+@media(max-width:810px){main{padding:0 14px 28px}section{display:block}article,aside{margin-bottom:14px;padding:16px}aside{position:static}td,th{font-size:13px}header div{font-size:13px}nav{padding:16px 0}.flex{gap:7px}}
+</style>
+<main><header><b>StepBack</b><div>Financial judgement &nbsp; / &nbsp; Pilot 2</div></header>
+<nav><div><h1>Would you revise the forecast?</h1><small>Two versions of each case differ by one fact. Review them separately.</small></div><select id="pick" aria-label="Case"></select></nav>
+<div class="flex"><strong id="progress"></strong><div class="flex"><button id="toggle">View version B</button><button id="next">Next case →</button></div></div>
+<section><article><div id="paper"></div></article>
+<aside><h2>Your forecast</h2><label for="value">Enter your estimate in thousands of dollars.</label>
+<form><input type="number" id="value" step="any" placeholder="e.g. 120" required><button class="primary">Check</button></form>
+<div id="out" role="status"></div>
+<details><summary>Show a hint</summary><p id="hint"></p></details>
+<details><summary>Check both calculations</summary><div id="key"></div></details>
+<details><summary>Read the model answers</summary><div id="responses"></div></details>
+<details><summary>How to read the scores</summary><p>A direct run asks for a number and a reason. A separate run asks for an arithmetic expression and an estimate. Python evaluates that expression exactly as submitted when it is valid. It never chooses an input.</p><p>The key grades numerical answers. A correct number can still come from mistaken reasoning.</p></details>
+</aside></section>
+<article><h2>Results on the 12 short pairs</h2><div id="stats"></div>
+<small>Fixed counts corrected forecasts. Kept counts sound drafts left alone. Both counts pairs where the model did both. The annual report is separate. Each column is out of 12. Formula and Python use the same responses.</small></article>
+<footer>Fictional companies. All responses are saved locally in this file. The models received the text of each brief separately. The answer key was withheld.</footer>
+</main>
+<script>
+const {rows,totals}=/*BUNDLE*/;
+const el=id=>document.getElementById(id), set=(id,text)=>el(id).textContent=text;
+const node=(tag,t)=>{const d=document.createElement(tag);d.textContent=t;return d};
+const fmt=n=>n==null?'invalid':n.toLocaleString('en-US',{maximumFractionDigits:5});
+function table(items){
+ const t=document.createElement('table');
+ items.forEach((row,i)=>{const tr=t.insertRow(); for(const a of row)tr.append(node(i?'td':'th',a))});return t
+}
+const byPair=i=>Object.keys(rows).filter(k=>rows[k].pair===i).sort().map(k=>rows[k]);
+const order=[13,...Array.from({length:12},(_,i)=>i+1)];
+for(const i of order){const r=byPair(i)[0];el('pick').add(new Option(i===13?'Annual report · Birch Quay':('Brief '+i+' · '+r.company),i))}
+const variants=i=>i===13?byPair(i).sort((a,b)=>b.facts.year-a.facts.year):byPair(i);
+let i=13,v=0,r;
+function draw(){
+ const pair=variants(i);r=pair[v];el('pick').value=i;
+ set('toggle','View version '+(v?'A':'B'));set('progress',(i===13?'Annual report':'Brief '+i+' of 12')+'  /  Version '+(v?'B':'A'));
+ document.querySelectorAll('details').forEach(d=>d.open=false);el('value').value='';set('out','');set('hint',r.hint);
+ const p=el('paper');p.replaceChildren();
+ const lines=r.brief.split('\n');
+ for(let j=0;j<lines.length;j++){
+ const a=lines[j].split(' | ');
+ if(a.length===3){const items=[a];while(j+1<lines.length&&lines[j+1].split(' | ').length===3&&!lines[j+1].endsWith(' | 2024 | 2025'))items.push(lines[++j].split(' | '));p.append(table(items))}
+ else if(a.length===2){p.append(node('h3',a[0]),node('p',a[1]))}
+ else p.append(node(j===0&&i===13?'h2':(i===13&&(/^[123]\. |^Management outlook|^Forecast request/.test(a[0]))?'h3':'p'),a[0]))}
+ const key=el('key');key.replaceChildren();pair.forEach((x,k)=>{key.append(node('b','Version '+(k?'B':'A')+' · '+fmt(x.target)),node('p',x.calc))});
+ const results=el('responses');results.replaceChildren();
+ for(const a of r.answers){const t=a.method==='direct'?'Direct':a.method==='extended'?'Extended reasoning':'Formula';results.append(node('b',a.model+' · '+t),node('p',String(a.detail)+'\n Estimate '+fmt(a.estimate)+(a.method==='formula'?' · Python '+fmt(a.computed):'')))}
+}
+el('pick').onchange=e=>{i=Number(e.target.value);v=0;draw()};
+el('toggle').onclick=()=>{v=1-v;draw()};
+el('next').onclick=()=>{i=order[(order.indexOf(i)+1)%13];v=0;draw()};
+document.querySelector('form').onsubmit=e=>{e.preventDefault();set('out',el('value').valueAsNumber===r.target?'Correct. '+r.calc:'That differs from the answer key. Check the figures or try a hint.')};
+el('stats').append(table([['Model','Method','Fixed','Kept','Both'],...totals]));draw();
+</script></html>

@@ -1,0 +1,143 @@
+[
+  {
+    "cost": 46,
+    "name": "Elmfold",
+    "price": 80,
+    "statements": [
+      {
+        "assets": 757,
+        "cash": 137,
+        "debt": 600,
+        "depreciation": 40,
+        "ebit": 146,
+        "equity": 157,
+        "expenses": 534,
+        "financing_cash": 0,
+        "interest": 30,
+        "investing_cash": -60,
+        "net_income": 87,
+        "opening_cash": 70,
+        "operating_cash": 127,
+        "plant": 620,
+        "sales": 720,
+        "tax": 29,
+        "units": 9,
+        "year": 2024
+      },
+      {
+        "assets": 870,
+        "cash": 230,
+        "debt": 600,
+        "depreciation": 40,
+        "ebit": 180,
+        "equity": 270,
+        "expenses": 580,
+        "financing_cash": 0,
+        "interest": 30,
+        "investing_cash": -60,
+        "net_income": 113,
+        "opening_cash": 137,
+        "operating_cash": 153,
+        "plant": 640,
+        "sales": 800,
+        "tax": 37,
+        "units": 10,
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "cost": 48,
+    "name": "Pinewell",
+    "price": 80,
+    "statements": [
+      {
+        "assets": 799,
+        "cash": 179,
+        "debt": 680,
+        "depreciation": 40,
+        "ebit": 192,
+        "equity": 119,
+        "expenses": 648,
+        "financing_cash": 0,
+        "interest": 34,
+        "investing_cash": -60,
+        "net_income": 119,
+        "opening_cash": 80,
+        "operating_cash": 159,
+        "plant": 620,
+        "sales": 880,
+        "tax": 39,
+        "units": 11,
+        "year": 2024
+      },
+      {
+        "assets": 942,
+        "cash": 302,
+        "debt": 680,
+        "depreciation": 40,
+        "ebit": 224,
+        "equity": 262,
+        "expenses": 696,
+        "financing_cash": 0,
+        "interest": 34,
+        "investing_cash": -60,
+        "net_income": 143,
+        "opening_cash": 179,
+        "operating_cash": 183,
+        "plant": 640,
+        "sales": 960,
+        "tax": 47,
+        "units": 12,
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "cost": 50,
+    "name": "Reedbox",
+    "price": 80,
+    "statements": [
+      {
+        "assets": 834,
+        "cash": 214,
+        "debt": 760,
+        "depreciation": 40,
+        "ebit": 230,
+        "equity": 74,
+        "expenses": 770,
+        "financing_cash": 0,
+        "interest": 38,
+        "investing_cash": -60,
+        "net_income": 144,
+        "opening_cash": 90,
+        "operating_cash": 184,
+        "plant": 620,
+        "sales": 1040,
+        "tax": 48,
+        "units": 13,
+        "year": 2024
+      },
+      {
+        "assets": 1001,
+        "cash": 361,
+        "debt": 760,
+        "depreciation": 40,
+        "ebit": 260,
+        "equity": 241,
+        "expenses": 820,
+        "financing_cash": 0,
+        "interest": 38,
+        "investing_cash": -60,
+        "net_income": 167,
+        "opening_cash": 214,
+        "operating_cash": 207,
+        "plant": 640,
+        "sales": 1120,
+        "tax": 55,
+        "units": 14,
+        "year": 2025
+      }
+    ]
+  }
+]

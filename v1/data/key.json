@@ -1,0 +1,332 @@
+{
+  "0378145f656c": {
+    "calculation": "Median increase 0, price rise 0. EBIT = 180 + 10 * (0 - 4) = 140.",
+    "draft": 140,
+    "facts": {
+      "share": 75,
+      "shocks": [
+        4,
+        0,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 1,
+    "target": 140
+  },
+  "28113a7e49f5": {
+    "calculation": "Before principal 233, due in 2026 0, reserve 60. Borrowing = 0.",
+    "draft": 0,
+    "facts": {
+      "capex": 150,
+      "cfo": 153,
+      "due": 580,
+      "floor": 60,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 7,
+    "target": 0
+  },
+  "2e186615356b": {
+    "calculation": "Median increase 6, price rise 3. EBIT = 260 + 14 * (3 - 6) = 218.",
+    "draft": 176,
+    "facts": {
+      "share": 50,
+      "shocks": [
+        6,
+        6,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 3,
+    "target": 218
+  },
+  "382ff132dadf": {
+    "calculation": "Before principal 325, due in 2026 0, reserve 70. Borrowing = 0.",
+    "draft": 0,
+    "facts": {
+      "capex": 160,
+      "cfo": 183,
+      "due": 640,
+      "floor": 70,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 8,
+    "target": 0
+  },
+  "49f246d49868": {
+    "calculation": "Median increase 10, price rise 8. EBIT = 180 + 10 * (8 - 10) = 160.",
+    "draft": 80,
+    "facts": {
+      "share": 80,
+      "shocks": [
+        10,
+        10,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 4,
+    "target": 160
+  },
+  "4d5a57750a60": {
+    "calculation": "Median increase 0, price rise 0. EBIT = 224 + 12 * (0 - 2) = 200.",
+    "draft": 200,
+    "facts": {
+      "share": 100,
+      "shocks": [
+        2,
+        0,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 5,
+    "target": 200
+  },
+  "589bd7ab0aae": {
+    "calculation": "Before principal 325, due in 2026 640, reserve 70. Borrowing = 385.",
+    "draft": 0,
+    "facts": {
+      "capex": 160,
+      "cfo": 183,
+      "due": 640,
+      "floor": 70,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 8,
+    "target": 385
+  },
+  "61a4742ff72e": {
+    "calculation": "Before principal 398, due in 2026 700, reserve 80. Borrowing = 382.",
+    "draft": 0,
+    "facts": {
+      "capex": 170,
+      "cfo": 207,
+      "due": 700,
+      "floor": 80,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 9,
+    "target": 382
+  },
+  "67f5cae54cda": {
+    "calculation": "Median increase 8, price rise 4. EBIT = 224 + 12 * (4 - 8) = 176.",
+    "draft": 128,
+    "facts": {
+      "share": 50,
+      "shocks": [
+        8,
+        8,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 2,
+    "target": 176
+  },
+  "76cced52c2b2": {
+    "calculation": "Median increase 4, price rise 3. EBIT = 180 + 10 * (3 - 4) = 170.",
+    "draft": 140,
+    "facts": {
+      "share": 75,
+      "shocks": [
+        4,
+        4,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 1,
+    "target": 170
+  },
+  "81856cdfce53": {
+    "calculation": "Before principal 233, due in 2026 580, reserve 60. Borrowing = 407.",
+    "draft": 0,
+    "facts": {
+      "capex": 150,
+      "cfo": 153,
+      "due": 580,
+      "floor": 60,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 7,
+    "target": 407
+  },
+  "986759062751": {
+    "calculation": "Median increase 0, price rise 0. EBIT = 260 + 14 * (0 - 6) = 176.",
+    "draft": 176,
+    "facts": {
+      "share": 50,
+      "shocks": [
+        6,
+        0,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 3,
+    "target": 176
+  },
+  "9c11afd08d0d": {
+    "calculation": "Median increase 0, price rise 0. EBIT = 180 + 10 * (0 - 10) = 80.",
+    "draft": 80,
+    "facts": {
+      "share": 80,
+      "shocks": [
+        10,
+        0,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 4,
+    "target": 80
+  },
+  "a904a3bf41da": {
+    "calculation": "Median increase 2, price rise 2. EBIT = 224 + 12 * (2 - 2) = 224.",
+    "draft": 200,
+    "facts": {
+      "share": 100,
+      "shocks": [
+        2,
+        2,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 5,
+    "target": 224
+  },
+  "c9c5bc989b0b": {
+    "calculation": "Before principal 203, due in 2026 0, reserve 90. Borrowing = 0.",
+    "draft": 0,
+    "facts": {
+      "capex": 180,
+      "cfo": 153,
+      "due": 520,
+      "floor": 90,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 10,
+    "target": 0
+  },
+  "d3bbc05523d2": {
+    "calculation": "Before principal 428, due in 2026 0, reserve 50. Borrowing = 0.",
+    "draft": 0,
+    "facts": {
+      "capex": 140,
+      "cfo": 207,
+      "due": 760,
+      "floor": 50,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 6,
+    "target": 0
+  },
+  "ddfd29fcc9e3": {
+    "calculation": "Before principal 398, due in 2026 0, reserve 80. Borrowing = 0.",
+    "draft": 0,
+    "facts": {
+      "capex": 170,
+      "cfo": 207,
+      "due": 700,
+      "floor": 80,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 9,
+    "target": 0
+  },
+  "e783a02f66dc": {
+    "calculation": "Median increase 0, price rise 0. EBIT = 224 + 12 * (0 - 8) = 128.",
+    "draft": 128,
+    "facts": {
+      "share": 50,
+      "shocks": [
+        8,
+        0,
+        0
+      ]
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Calculate the middle cost increase across suppliers and apply the contract to selling price.",
+    "pair": 2,
+    "target": 128
+  },
+  "ea0e5fb5f88e": {
+    "calculation": "Before principal 203, due in 2026 520, reserve 90. Borrowing = 407.",
+    "draft": 0,
+    "facts": {
+      "capex": 180,
+      "cfo": 153,
+      "due": 520,
+      "floor": 90,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 10,
+    "target": 407
+  },
+  "f3164134609f": {
+    "calculation": "Before principal 428, due in 2026 760, reserve 50. Borrowing = 382.",
+    "draft": 0,
+    "facts": {
+      "capex": 140,
+      "cfo": 207,
+      "due": 760,
+      "floor": 50,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check whether principal is due in 2026 and preserve the minimum cash balance after payment.",
+    "pair": 6,
+    "target": 382
+  }
+}

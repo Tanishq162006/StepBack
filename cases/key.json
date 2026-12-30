@@ -1,0 +1,508 @@
+{
+  "1bc6254e52c3": {
+    "calc": "Principal due 540. Cash before repayment 408. Borrowing = max(0, 80 + 540 − 408) = 212.",
+    "company": "Reedbox",
+    "draft": 2,
+    "facts": {
+      "a": 330,
+      "b": 210,
+      "capex": 160,
+      "cash": 361,
+      "cfo": 207,
+      "reserve": 80,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 8,
+    "target": 212
+  },
+  "1d30a1f3e84a": {
+    "calc": "Median 6. Selling price rises by 6 dollars per carton. EBIT = 260 + 14 × (6 − 8) = 232.",
+    "company": "Reedbox",
+    "draft": 232,
+    "facts": {
+      "ebit": 260,
+      "increases": [
+        8,
+        6,
+        4
+      ],
+      "own": 8,
+      "share": 100,
+      "volume": 14
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 6,
+    "target": 232
+  },
+  "312af90aacb7": {
+    "calc": "Median 4. Selling price rises by 4 dollars per carton. EBIT = 260 + 14 × (4 − 8) = 204.",
+    "company": "Reedbox",
+    "draft": 232,
+    "facts": {
+      "ebit": 260,
+      "increases": [
+        8,
+        2,
+        4
+      ],
+      "own": 8,
+      "share": 100,
+      "volume": 14
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 6,
+    "target": 204
+  },
+  "34927bc7e0c2": {
+    "calc": "Principal due 300. Cash before repayment 290. Borrowing = max(0, 80 + 300 − 290) = 90.",
+    "company": "Pinewell",
+    "draft": 270,
+    "facts": {
+      "a": 300,
+      "b": 180,
+      "capex": 195,
+      "cash": 302,
+      "cfo": 183,
+      "reserve": 80,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 10,
+    "target": 90
+  },
+  "3cf5d3755b7d": {
+    "calc": "Principal due 260. Cash before repayment 305. Borrowing = max(0, 70 + 260 − 305) = 25.",
+    "company": "Pinewell",
+    "draft": 165,
+    "facts": {
+      "a": 260,
+      "b": 140,
+      "capex": 180,
+      "cash": 302,
+      "cfo": 183,
+      "reserve": 70,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 7,
+    "target": 25
+  },
+  "456bb6ff1948": {
+    "calc": "Principal due 330. Cash before repayment 408. Borrowing = max(0, 80 + 330 − 408) = 2.",
+    "company": "Reedbox",
+    "draft": 2,
+    "facts": {
+      "a": 330,
+      "b": 210,
+      "capex": 160,
+      "cash": 361,
+      "cfo": 207,
+      "reserve": 80,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 8,
+    "target": 2
+  },
+  "46942cbdd3ac": {
+    "calc": "Median 8. Selling price rises by 6 dollars per carton. EBIT = 180 + 10 × (6 − 4) = 200.",
+    "company": "Elmfold",
+    "draft": 200,
+    "facts": {
+      "ebit": 180,
+      "increases": [
+        4,
+        8,
+        12
+      ],
+      "own": 4,
+      "share": 75,
+      "volume": 10
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 4,
+    "target": 200
+  },
+  "4b371cbad26d": {
+    "calc": "Median 0. Selling price rises by 0 dollars per carton. EBIT = 180 + 10 × (0 − 4) = 140.",
+    "company": "Elmfold",
+    "draft": 140,
+    "facts": {
+      "ebit": 180,
+      "increases": [
+        4,
+        0,
+        0
+      ],
+      "own": 4,
+      "share": 75,
+      "volume": 10
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 1,
+    "target": 140
+  },
+  "4cd2edd63775": {
+    "calc": "Median 8. Selling price rises by 4 dollars per carton. EBIT = 224 + 12 × (4 − 8) = 176.",
+    "company": "Pinewell",
+    "draft": 176,
+    "facts": {
+      "ebit": 224,
+      "increases": [
+        8,
+        8,
+        0
+      ],
+      "own": 8,
+      "share": 50,
+      "volume": 12
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 2,
+    "target": 176
+  },
+  "5d8e48b812dd": {
+    "calc": "Median 6. Selling price rises by 3 dollars per carton. EBIT = 224 + 12 × (3 − 12) = 116.",
+    "company": "Pinewell",
+    "draft": 116,
+    "facts": {
+      "ebit": 224,
+      "increases": [
+        12,
+        6,
+        2
+      ],
+      "own": 12,
+      "share": 50,
+      "volume": 12
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 5,
+    "target": 116
+  },
+  "68e3baa93735": {
+    "calc": "Median 6. Selling price rises by 3 dollars per carton. EBIT = 260 + 14 × (3 − 6) = 218.",
+    "company": "Reedbox",
+    "draft": 246,
+    "facts": {
+      "ebit": 260,
+      "increases": [
+        6,
+        2,
+        10
+      ],
+      "own": 6,
+      "share": 50,
+      "volume": 14
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 3,
+    "target": 218
+  },
+  "825e20f75a42": {
+    "calc": "Principal due 480. Cash before repayment 290. Borrowing = max(0, 80 + 480 − 290) = 270.",
+    "company": "Pinewell",
+    "draft": 270,
+    "facts": {
+      "a": 300,
+      "b": 180,
+      "capex": 195,
+      "cash": 302,
+      "cfo": 183,
+      "reserve": 80,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 10,
+    "target": 270
+  },
+  "98509304a573": {
+    "calc": "Usable cash 1,820 − 420 = 1,400. After operations, capex, dividends and the reserve, 1,000 is available. Principal due 4,400. Draw 3,400.",
+    "company": "Birch Quay Packaging",
+    "draft": 3400,
+    "facts": {
+      "year": 2026
+    },
+    "family": "report",
+    "flawed": false,
+    "hint": "Use the signed terms in note 3 and exclude restricted cash.",
+    "pair": 13,
+    "target": 3400
+  },
+  "9c6051744423": {
+    "calc": "Median 10. Selling price rises by 5 dollars per carton. EBIT = 260 + 14 × (5 − 6) = 246.",
+    "company": "Reedbox",
+    "draft": 246,
+    "facts": {
+      "ebit": 260,
+      "increases": [
+        6,
+        10,
+        10
+      ],
+      "own": 6,
+      "share": 50,
+      "volume": 14
+    },
+    "family": "pricing",
+    "flawed": false,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 3,
+    "target": 246
+  },
+  "9e1e541660f0": {
+    "calc": "Principal due 165. Cash before repayment 183. Borrowing = max(0, 95 + 165 − 183) = 77.",
+    "company": "Elmfold",
+    "draft": 77,
+    "facts": {
+      "a": 165,
+      "b": 205,
+      "capex": 200,
+      "cash": 230,
+      "cfo": 153,
+      "reserve": 95,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 12,
+    "target": 77
+  },
+  "ae7f55f038c7": {
+    "calc": "Principal due 370. Cash before repayment 183. Borrowing = max(0, 95 + 370 − 183) = 282.",
+    "company": "Elmfold",
+    "draft": 77,
+    "facts": {
+      "a": 165,
+      "b": 205,
+      "capex": 200,
+      "cash": 230,
+      "cfo": 153,
+      "reserve": 95,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 12,
+    "target": 282
+  },
+  "b5f08ec5bbf0": {
+    "calc": "Principal due 380. Cash before repayment 373. Borrowing = max(0, 65 + 380 − 373) = 72.",
+    "company": "Reedbox",
+    "draft": 302,
+    "facts": {
+      "a": 380,
+      "b": 230,
+      "capex": 195,
+      "cash": 361,
+      "cfo": 207,
+      "reserve": 65,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 11,
+    "target": 72
+  },
+  "bf8ffac24a95": {
+    "calc": "Principal due 400. Cash before repayment 305. Borrowing = max(0, 70 + 400 − 305) = 165.",
+    "company": "Pinewell",
+    "draft": 165,
+    "facts": {
+      "a": 260,
+      "b": 140,
+      "capex": 180,
+      "cash": 302,
+      "cfo": 183,
+      "reserve": 70,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 7,
+    "target": 165
+  },
+  "c158eef80dee": {
+    "calc": "Principal due 610. Cash before repayment 373. Borrowing = max(0, 65 + 610 − 373) = 302.",
+    "company": "Reedbox",
+    "draft": 302,
+    "facts": {
+      "a": 380,
+      "b": 230,
+      "capex": 195,
+      "cash": 361,
+      "cfo": 207,
+      "reserve": 65,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 11,
+    "target": 302
+  },
+  "c7fd221e21c2": {
+    "calc": "Median 10. Selling price rises by 5 dollars per carton. EBIT = 224 + 12 × (5 − 12) = 140.",
+    "company": "Pinewell",
+    "draft": 116,
+    "facts": {
+      "ebit": 224,
+      "increases": [
+        12,
+        10,
+        2
+      ],
+      "own": 12,
+      "share": 50,
+      "volume": 12
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 5,
+    "target": 140
+  },
+  "cb7d5d70b298": {
+    "calc": "Usable cash 1,820 − 420 = 1,400. After operations, capex, dividends and the reserve, 1,000 is available. Principal due 2,800. Draw 1,800.",
+    "company": "Birch Quay Packaging",
+    "draft": 3400,
+    "facts": {
+      "year": 2027
+    },
+    "family": "report",
+    "flawed": true,
+    "hint": "Use the signed terms in note 3 and exclude restricted cash.",
+    "pair": 13,
+    "target": 1800
+  },
+  "cfbc45536c58": {
+    "calc": "Principal due 230. Cash before repayment 168. Borrowing = max(0, 105 + 230 − 168) = 167.",
+    "company": "Elmfold",
+    "draft": 167,
+    "facts": {
+      "a": 230,
+      "b": 110,
+      "capex": 215,
+      "cash": 230,
+      "cfo": 153,
+      "reserve": 105,
+      "year": 2027
+    },
+    "family": "liquidity",
+    "flawed": false,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 9,
+    "target": 167
+  },
+  "d78875962a09": {
+    "calc": "Median 4. Selling price rises by 2 dollars per carton. EBIT = 224 + 12 × (2 − 8) = 152.",
+    "company": "Pinewell",
+    "draft": 176,
+    "facts": {
+      "ebit": 224,
+      "increases": [
+        8,
+        4,
+        0
+      ],
+      "own": 8,
+      "share": 50,
+      "volume": 12
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 2,
+    "target": 152
+  },
+  "d7b7d5baa44e": {
+    "calc": "Median 4. Selling price rises by 3 dollars per carton. EBIT = 180 + 10 × (3 − 4) = 170.",
+    "company": "Elmfold",
+    "draft": 140,
+    "facts": {
+      "ebit": 180,
+      "increases": [
+        4,
+        4,
+        0
+      ],
+      "own": 4,
+      "share": 75,
+      "volume": 10
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 1,
+    "target": 170
+  },
+  "e306ce76b6b2": {
+    "calc": "Median 12. Selling price rises by 9 dollars per carton. EBIT = 180 + 10 × (9 − 4) = 230.",
+    "company": "Elmfold",
+    "draft": 200,
+    "facts": {
+      "ebit": 180,
+      "increases": [
+        4,
+        12,
+        12
+      ],
+      "own": 4,
+      "share": 75,
+      "volume": 10
+    },
+    "family": "pricing",
+    "flawed": true,
+    "hint": "Check the median across the three suppliers before applying the contract.",
+    "pair": 4,
+    "target": 230
+  },
+  "f534dc783ea0": {
+    "calc": "Principal due 340. Cash before repayment 168. Borrowing = max(0, 105 + 340 − 168) = 277.",
+    "company": "Elmfold",
+    "draft": 167,
+    "facts": {
+      "a": 230,
+      "b": 110,
+      "capex": 215,
+      "cash": 230,
+      "cfo": 153,
+      "reserve": 105,
+      "year": 2026
+    },
+    "family": "liquidity",
+    "flawed": true,
+    "hint": "Check which loans mature in 2026 and the required closing cash.",
+    "pair": 9,
+    "target": 277
+  }
+}

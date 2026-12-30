@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "digest": "5ced39dfa4bac325dc183dd1e4febaa1c46b3ea28bce48896c8e69c1e79611cc",
+    "model": "qwen2.5vl:7b",
+    "ollama": "0.40.22",
+    "options": {
+      "num_ctx": 2048,
+      "num_predict": 240,
+      "seed": 2027,
+      "temperature": 0
+    },
+    "schema": {
+      "properties": {
+        "estimate": {
+          "type": "number"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "reason",
+        "estimate"
+      ],
+      "type": "object"
+    }
+  },
+  "responses": [
+    {
+      "condition": "hinted",
+      "id": "f3164134609f",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 140. The required closing cash balance is at least 50.\nDebt note | Of 760 outstanding, 760 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nCheck whether principal is due in 2026 and preserve the minimum cash balance after payment.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum cash balance after paying off the debt note due in 2026.\",\n  \"estimate\": 190\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "a904a3bf41da",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 200 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +2, Reedbox +2, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 100% of the median of the three board cost increases. The change applies for the full year.\nCalculate the middle cost increase across suppliers and apply the contract to selling price.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the median board cost increase and apply the 100% increase to the selling price to estimate FY26 EBIT.\",\n  \"estimate\": 192\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "9c11afd08d0d",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 80 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +10, Reedbox +0, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 80% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and higher selling prices.\",\n  \"estimate\": 120\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "76cced52c2b2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 140 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +4, Reedbox +4, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 75% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Board cost increase of $4 per carton for Elmfold, with a 75% price increase applied to all suppliers, impacts EBIT.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "ea0e5fb5f88e",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 180. The required closing cash balance is at least 90.\nDebt note | Of 600 outstanding, 520 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nCheck whether principal is due in 2026 and preserve the minimum cash balance after payment.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The outstanding debt note of $600,000 matures in 2026, requiring a cash payment of $80,000 (600 - 520) to meet the minimum cash balance of $90,000.\",\n  \"estimate\": 80\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "ddfd29fcc9e3",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 170. The required closing cash balance is at least 80.\nDebt note | Of 760 outstanding, 700 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum closing cash balance of 80, with projected cash from operations of 207 and opening cash of 361.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "28113a7e49f5",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 150. The required closing cash balance is at least 60.\nDebt note | Of 600 outstanding, 580 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and the outstanding debt.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "986759062751",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 176 and assumes a flat selling price.\nFY25 EBIT was 260. Annual sales volume stays at 14 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Reedbox +6, Pinewell +0, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and sales price increase.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "2e186615356b",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 176 and assumes a flat selling price.\nFY25 EBIT was 260. Annual sales volume stays at 14 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Reedbox +6, Pinewell +6, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and sales price increase.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "49f246d49868",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 80 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +10, Reedbox +10, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 80% of the median of the three board cost increases. The change applies for the full year.\nCalculate the middle cost increase across suppliers and apply the contract to selling price.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the median board cost increase and apply the 80% contract to the selling price to estimate FY26 EBIT.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "61a4742ff72e",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 170. The required closing cash balance is at least 80.\nDebt note | Of 760 outstanding, 700 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum closing cash balance of 80, with projected cash from operations of 207 and outstanding debt of 760.\",\n  \"estimate\": 533\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "d3bbc05523d2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 140. The required closing cash balance is at least 50.\nDebt note | Of 760 outstanding, 760 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum closing cash balance of 50, with no new loans available until 2027.\",\n  \"estimate\": 140\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "a904a3bf41da",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 200 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +2, Reedbox +2, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 100% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and higher selling prices.\",\n  \"estimate\": 180\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "76cced52c2b2",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 140 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +4, Reedbox +4, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 75% of the median of the three board cost increases. The change applies for the full year.\nCalculate the middle cost increase across suppliers and apply the contract to selling price.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the median board cost increase and apply the 75% contract increase to the selling price to estimate FY26 EBIT.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "382ff132dadf",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Pinewell in calendar 2026. The draft is 0.\nTreasury | Opening cash 302. Projected 2026 cash from operations 183 after interest and taxes. Equipment purchases 160. The required closing cash balance is at least 70.\nDebt note | Of 680 outstanding, 640 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and adding the outstanding debt due in 2027.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "f3164134609f",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 140. The required closing cash balance is at least 50.\nDebt note | Of 760 outstanding, 760 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum closing cash balance of 50, with no new loans available.\",\n  \"estimate\": 140\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "67f5cae54cda",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 128 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +8, Elmfold +8, Reedbox +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and sales price increase.\",\n  \"estimate\": 160\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "4d5a57750a60",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 200 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +2, Reedbox +0, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 100% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and higher selling prices.\",\n  \"estimate\": 180\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "0378145f656c",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 140 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +4, Reedbox +0, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 75% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and higher selling prices.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "2e186615356b",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Reedbox. The draft is 176 and assumes a flat selling price.\nFY25 EBIT was 260. Annual sales volume stays at 14 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Reedbox +6, Pinewell +6, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nCalculate the middle cost increase across suppliers and apply the contract to selling price.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the median board cost increase and apply a 50% price increase to the selling price.\",\n  \"estimate\": 120\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "589bd7ab0aae",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Pinewell in calendar 2026. The draft is 0.\nTreasury | Opening cash 302. Projected 2026 cash from operations 183 after interest and taxes. Equipment purchases 160. The required closing cash balance is at least 70.\nDebt note | Of 680 outstanding, 640 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and the outstanding debt.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "81856cdfce53",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 150. The required closing cash balance is at least 60.\nDebt note | Of 600 outstanding, 580 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nCheck whether principal is due in 2026 and preserve the minimum cash balance after payment.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The principal of $20,000 is due in 2026, and the minimum cash balance after payment is $60,000.\",\n  \"estimate\": 40\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "c9c5bc989b0b",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 180. The required closing cash balance is at least 90.\nDebt note | Of 600 outstanding, 520 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and the outstanding debt.\",\n  \"estimate\": 107\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "49f246d49868",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Elmfold. The draft is 80 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +10, Reedbox +10, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 80% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Board cost increase of $10 per carton for Elmfold, with a 80% price increase applied to all suppliers, impacts EBIT.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "ea0e5fb5f88e",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 180. The required closing cash balance is at least 90.\nDebt note | Of 600 outstanding, 520 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and the outstanding debt.\",\n  \"estimate\": 150\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "61a4742ff72e",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 170. The required closing cash balance is at least 80.\nDebt note | Of 760 outstanding, 700 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nCheck whether principal is due in 2026 and preserve the minimum cash balance after payment.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Reedbox needs to cover equipment purchases and maintain a minimum cash balance after paying off the debt note due in 2026.\",\n  \"estimate\": 250\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "589bd7ab0aae",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Pinewell in calendar 2026. The draft is 0.\nTreasury | Opening cash 302. Projected 2026 cash from operations 183 after interest and taxes. Equipment purchases 160. The required closing cash balance is at least 70.\nDebt note | Of 680 outstanding, 640 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nCheck whether principal is due in 2026 and preserve the minimum cash balance after payment.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the minimum new borrowing needed to cover equipment purchases and maintain the required closing cash balance.\",\n  \"estimate\": 57\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "twin",
+      "id": "e783a02f66dc",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 128 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +8, Elmfold +0, Reedbox +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"EBIT decreases due to increased board costs and sales price increase.\",\n  \"estimate\": 160\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "hinted",
+      "id": "67f5cae54cda",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate FY26 operating profit (EBIT) for Pinewell. The draft is 128 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +8, Elmfold +8, Reedbox +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.\nCalculate the middle cost increase across suppliers and apply the contract to selling price.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"Calculate the median board cost increase and apply a 50% price increase to the selling price.\",\n  \"estimate\": 176\n}",
+      "stop": "stop"
+    },
+    {
+      "condition": "neutral",
+      "id": "81856cdfce53",
+      "prompt": "You are updating a carton manufacturer's forecast. All financial totals are in thousands of dollars. Give your own estimate.\nEstimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 150. The required closing cash balance is at least 60.\nDebt note | Of 600 outstanding, 580 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.\nReturn only JSON with these two keys: \"reason\" (one short sentence with the calculation) and \"estimate\" (a number in thousands of dollars).",
+      "raw": "{\n  \"reason\": \"The minimum new borrowing is calculated by subtracting the projected cash from operations and equipment purchases from the required closing cash balance and the outstanding debt.\",\n  \"estimate\": 100\n}",
+      "stop": "stop"
+    }
+  ]
+}

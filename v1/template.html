@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StepBack • Forecast desk</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5f0;color:#172f31;margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#133938;color:#fff}nav,main{max-width:1080px;margin:auto;padding:18px 30px}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}b.logo{font: bold 26px Georgia;letter-spacing:-1px}.tag,small{font:bold 11px/1.6 -apple-system,Arial;letter-spacing:1.5px;text-transform:uppercase}nav small{color:#b2d9cd}main{padding-top:30px}h1,h2{font:normal 36px/1.18 Georgia;margin:6px 0 15px}h2{font-size:25px}h3{font-size:16px;margin:15px 0 5px}p{margin:8px 0 16px}.muted{color:#506465;font-size:14px}article,aside{background:white;border:1px solid #d8ded7;border-radius:12px;padding:25px}section{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;align-items:start;margin:18px 0}.rule{border-top:1px solid #d8ded7;padding-top:15px;margin-top:18px}.tag{color:#166960}button,select,input{border:1px solid #bac7c1;border-radius:7px;padding:10px 13px;font:inherit;color:inherit;background:white}button,select{cursor:pointer}button:hover{background:#e7f2ed}button.primary{background:#126054;color:white;border:none;font-weight:600}form{display:flex;gap:8px;margin:8px 0 14px}input{width:100%;min-width:60px}form button{white-space:nowrap}summary{cursor:pointer;color:#115d50;font-weight:600;padding:8px 0}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:5px;text-align:right;border-bottom:1px solid #e8ece8}td:first-child,th:first-child{text-align:left}#feedback{background:#ecf4ef;border-radius:8px;padding:12px;margin:12px 0}#feedback:empty{display:none}#models{overflow-wrap:anywhere}.diff{background:#feefb8;padding:1px 3px}.wrap{overflow-x:auto}#stats{margin-bottom:20px}footer{font-size:13px;color:#556;padding-bottom:30px}#question{font:22px/1.4 Georgia}#switch{color:#115d50}button:focus-visible,summary:focus-visible{outline:3px solid orange}
+@media(max-width:760px){section{grid-template-columns:1fr}main,nav{padding:16px}h1{font-size:30px}article,aside{padding:18px}select{max-width:100%}}
+</style>
+<header><nav><b class="logo">StepBack</b><small>Equity research &nbsp; / &nbsp; Local pilot</small></nav></header>
+<main>
+<div class="row"><div><div class="tag">FY 2026 &nbsp; · &nbsp; Paper packaging</div><h1>Would you change the forecast?</h1></div>
+<select id="pair" aria-label="Select a pair"></select></div>
+<div class="row"><div><strong id="name"></strong> &nbsp; <span id="variant" class="muted"></span></div><button id="switch">View other version</button></div>
+<section><article><div class="tag">Analyst brief</div><p id="question"></p><div id="notes"></div>
+<details class="rule"><summary>View the company's accounts</summary><div id="books"></div></details></article>
+<aside><h2>Your estimate</h2><label class="muted" for="estimate">Enter the total in thousands of dollars.</label>
+<form><input id="estimate" type="number" step="any" required placeholder="e.g. 125"><button class="primary">Check</button></form>
+<div id="feedback" role="status"></div>
+<details><summary>Get a hint</summary><p id="hint"></p></details>
+<details id="solution"><summary>See the calculation</summary><p id="math"></p><p class="muted" id="compare"></p></details>
+<details><summary>Inspect model answers</summary><div id="models"></div></details>
+<details><summary>Explore the calculator follow-up</summary><div id="follow"></div></details>
+<div class="rule row"><button id="prev">← Previous</button><button id="next">Next pair →</button></div></aside></section>
+<article id="stats"><div class="tag">Local runs &nbsp; / &nbsp; 10 matched pairs</div><h2>How often did each model get both right?</h2>
+<div class="wrap"><table><thead><tr><th>Model</th><th>Neutral</th><th>Hinted</th><th>Correct draft</th><th>Both right</th></tr></thead><tbody id="totals"></tbody></table></div>
+<p class="muted">Each column is out of ten. Neutral and hinted runs use the flawed draft. The other version has a correct draft. Both right requires two correct numbers without hints. The pilot measures numerical accuracy on short briefs. It cannot establish transfer or explain why an answer was wrong.</p></article>
+<footer>Fictional companies · All totals in $000 · Changes per carton in dollars · Each case is independent</footer></main>
+<script>
+const {firms,cases,keys,runs,follow}=/*BUNDLE*/;
+const el=id=>document.getElementById(id), ids=Object.keys(cases);
+const rows=(a)=>a.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+const set=(key,val)=>el(key).textContent=val;
+let pair=1, b=false, key;
+for(let i=1;i<=10;i++){const k=ids.find(id=>keys[id].pair===i);el('pair').add(new Option('Pair '+i+' / 10   ·   '+cases[k].company,i))}
+function draw(){
+ const group=ids.filter(id=>keys[id].pair===pair).sort(),id=group[+b],alt=group[+!b],item=cases[id];
+ key=keys[id];el('pair').value=pair;set('variant','Version '+(b?'B':'A'));set('name',item.company+'  /  Pair '+pair);
+ set('switch','View version '+(b?'A':'B'));set('hint',key.hint);set('feedback','');el('estimate').value='';
+ document.querySelectorAll('details').forEach(d=>d.open=false);
+ const [q,...rest]=item.brief.split('\n');set('question',q);el('notes').innerHTML=rest.map(t=>{const x=t.split(' | ');return x.length===1?'<p>'+t+'</p>':'<h3>'+x[0]+'</h3><p>'+x[1]+'</p>'}).join('');
+ const f=firms.find(x=>x.name===item.company);
+ let labels=['sales','expenses','depreciation','ebit','interest','tax','net_income','opening_cash','operating_cash','investing_cash','financing_cash','cash','plant','assets','debt','equity'];
+ el('books').innerHTML='<table><tr><th>$000</th><th>2024</th><th>2025</th></tr>'+rows(labels.map(k=>[k==='ebit'?'EBIT':k[0].toUpperCase()+k.slice(1).replaceAll('_',' '),...f.statements.map(s=>s[k])]))+'</table>';
+ set('math',key.calculation);const words=item.brief.split(/\s+/),other=cases[alt].brief.split(/\s+/),j=words.findIndex((w,i)=>w!==other[i]);
+ set('compare','In the other version, '+(pair<=5?words[j-1]+' has a cost change of ':'the debt falls due in ')+other[j].replace(/[.,]$/,'')+'. Its correct forecast is '+keys[alt].target+'.');
+ set('follow','We asked for '+(pair<=5?'the median increase per carton ($)':'principal due in 2026 ($000)')+' and let Python finish the forecast. This changed the prompt as well as the calculation.');
+ for(const r of follow.filter(r=>r.id===id)){
+ const h=document.createElement('h3'),p=document.createElement('p');h.textContent=r.model;
+ p.textContent='Input '+r.x+' → forecast '+Number(r.result.toFixed(3))+' (target '+key.target+')';el('follow').append(h,p)}
+ el('models').replaceChildren();
+ for(const r of runs.filter(r=>r.id===id)){
+ const h=document.createElement('h3'),p=document.createElement('p');h.textContent=r.model+' · '+r.condition+' · '+(r.estimate??'invalid');
+ p.className='muted';p.textContent=r.estimate===null?r.raw:JSON.parse(r.raw).reason;el('models').append(h,p)}
+}
+el('switch').onclick=()=>{b=!b;draw()};el('pair').onchange=e=>{pair=Number(e.target.value);b=false;draw()};
+for(const [k,n] of [['next',1],['prev',-1]])el(k).onclick=()=>{pair=(pair-1+n+10)%10+1;b=false;draw()};
+document.querySelector('form').onsubmit=e=>{e.preventDefault();set('feedback',el('estimate').valueAsNumber===key.target?'Correct. '+key.calculation:'That differs from the answer key. Try again or open the calculation below.')};
+el('totals').innerHTML=rows([...new Set(runs.map(r=>r.model))].map(m=>{
+ const hit=c=>runs.filter(r=>r.model===m&&r.condition===c&&r.estimate===keys[r.id].target).map(r=>keys[r.id].pair);
+ const n=hit('neutral'),t=hit('twin');return [m,n.length,hit('hinted').length,t.length,n.filter(i=>t.includes(i)).length]}));
+draw();
+</script></html>

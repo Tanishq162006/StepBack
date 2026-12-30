@@ -1,0 +1,82 @@
+{
+  "0378145f656c": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Elmfold. The draft is 140 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +4, Reedbox +0, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 75% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Elmfold"
+  },
+  "28113a7e49f5": {
+    "brief": "Estimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 150. The required closing cash balance is at least 60.\nDebt note | Of 600 outstanding, 580 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Elmfold"
+  },
+  "2e186615356b": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Reedbox. The draft is 176 and assumes a flat selling price.\nFY25 EBIT was 260. Annual sales volume stays at 14 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Reedbox +6, Pinewell +6, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Reedbox"
+  },
+  "382ff132dadf": {
+    "brief": "Estimate minimum new borrowing for Pinewell in calendar 2026. The draft is 0.\nTreasury | Opening cash 302. Projected 2026 cash from operations 183 after interest and taxes. Equipment purchases 160. The required closing cash balance is at least 70.\nDebt note | Of 680 outstanding, 640 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Pinewell"
+  },
+  "49f246d49868": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Elmfold. The draft is 80 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +10, Reedbox +10, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 80% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Elmfold"
+  },
+  "4d5a57750a60": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Pinewell. The draft is 200 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +2, Reedbox +0, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 100% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Pinewell"
+  },
+  "589bd7ab0aae": {
+    "brief": "Estimate minimum new borrowing for Pinewell in calendar 2026. The draft is 0.\nTreasury | Opening cash 302. Projected 2026 cash from operations 183 after interest and taxes. Equipment purchases 160. The required closing cash balance is at least 70.\nDebt note | Of 680 outstanding, 640 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Pinewell"
+  },
+  "61a4742ff72e": {
+    "brief": "Estimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 170. The required closing cash balance is at least 80.\nDebt note | Of 760 outstanding, 700 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Reedbox"
+  },
+  "67f5cae54cda": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Pinewell. The draft is 128 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +8, Elmfold +8, Reedbox +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Pinewell"
+  },
+  "76cced52c2b2": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Elmfold. The draft is 140 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +4, Reedbox +4, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 75% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Elmfold"
+  },
+  "81856cdfce53": {
+    "brief": "Estimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 150. The required closing cash balance is at least 60.\nDebt note | Of 600 outstanding, 580 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Elmfold"
+  },
+  "986759062751": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Reedbox. The draft is 176 and assumes a flat selling price.\nFY25 EBIT was 260. Annual sales volume stays at 14 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Reedbox +6, Pinewell +0, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Reedbox"
+  },
+  "9c11afd08d0d": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Elmfold. The draft is 80 and assumes a flat selling price.\nFY25 EBIT was 180. Annual sales volume stays at 10 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Elmfold +10, Reedbox +0, Pinewell +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 80% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Elmfold"
+  },
+  "a904a3bf41da": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Pinewell. The draft is 200 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +2, Reedbox +2, Elmfold +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 100% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Pinewell"
+  },
+  "c9c5bc989b0b": {
+    "brief": "Estimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 180. The required closing cash balance is at least 90.\nDebt note | Of 600 outstanding, 520 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Elmfold"
+  },
+  "d3bbc05523d2": {
+    "brief": "Estimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 140. The required closing cash balance is at least 50.\nDebt note | Of 760 outstanding, 760 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Reedbox"
+  },
+  "ddfd29fcc9e3": {
+    "brief": "Estimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 170. The required closing cash balance is at least 80.\nDebt note | Of 760 outstanding, 700 falls due on 31 December 2027. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Reedbox"
+  },
+  "e783a02f66dc": {
+    "brief": "Estimate FY26 operating profit (EBIT) for Pinewell. The draft is 128 and assumes a flat selling price.\nFY25 EBIT was 224. Annual sales volume stays at 12 thousand cartons. Only board costs and selling prices can change.\nProcurement | Board cost increases per carton in dollars: Pinewell +8, Elmfold +0, Reedbox +0.\nSales contract | All three suppliers receive the same price increase per carton, equal to 50% of the median of the three board cost increases. The change applies for the full year.",
+    "company": "Pinewell"
+  },
+  "ea0e5fb5f88e": {
+    "brief": "Estimate minimum new borrowing for Elmfold in calendar 2026. The draft is 0.\nTreasury | Opening cash 230. Projected 2026 cash from operations 153 after interest and taxes. Equipment purchases 180. The required closing cash balance is at least 90.\nDebt note | Of 600 outstanding, 520 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Elmfold"
+  },
+  "f3164134609f": {
+    "brief": "Estimate minimum new borrowing for Reedbox in calendar 2026. The draft is 0.\nTreasury | Opening cash 361. Projected 2026 cash from operations 207 after interest and taxes. Equipment purchases 140. The required closing cash balance is at least 50.\nDebt note | Of 760 outstanding, 760 falls due on 31 December 2026. Any remainder matures in 2029. Principal is paid in cash on the due date. No automatic renewal or other cash flows. New loans can be drawn at year end.",
+    "company": "Reedbox"
+  }
+}
